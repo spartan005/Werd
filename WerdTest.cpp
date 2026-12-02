@@ -90,8 +90,3 @@ TEST(WerdTest, two_guess_test) {
   game.guess("abc");
   ASSERT_EQ( 2, game.guesses() );
 }
-
-
-
-
-
